@@ -1,0 +1,416 @@
+/* ===== Hero Kenali Dirimu ===== */
+.hero--quiz {
+  padding: 36px 20px 42px;
+  text-align: center;
+}
+
+.quiz-hero__inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-size: .86rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--teal-dark); }
+.breadcrumb a:hover { text-decoration: underline; }
+
+.quiz-title {
+  margin: 0 0 14px;
+  font-size: clamp(2.1rem, 7.5vw, 3.4rem);
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -.02em;
+  line-height: 1.12;
+}
+.quiz-title span { color: var(--teal); }
+
+.quiz-desc {
+  margin: 0 auto;
+  max-width: 54ch;
+  font-size: clamp(.94rem, 3.6vw, 1.05rem);
+  font-weight: 500;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ===== Kotak Kuis ===== */
+.quiz-section {
+  padding-top: 28px;
+  padding-bottom: 48px;
+}
+
+.quiz-card,
+.result-card {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(22px, 4vw, 36px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  animation: fadeQuiz .45s ease both;
+}
+
+@keyframes fadeQuiz {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Pertanyaan & pilihan muncul bertahap saat berpindah soal. */
+@keyframes quizItemIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.quiz-question.is-entering,
+.quiz-option.is-entering {
+  animation: quizItemIn .38s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.quiz-option:nth-child(2).is-entering { animation-delay: .05s; }
+.quiz-option:nth-child(3).is-entering { animation-delay: .10s; }
+.quiz-option:nth-child(4).is-entering { animation-delay: .15s; }
+
+/* Hasil muncul bertahap setelah kuis selesai. */
+@keyframes resultItemIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.result-card.is-revealed > * {
+  animation: resultItemIn .45s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.result-card.is-revealed > :nth-child(2) { animation-delay: .06s; }
+.result-card.is-revealed > :nth-child(3) { animation-delay: .12s; }
+.result-card.is-revealed > :nth-child(4) { animation-delay: .18s; }
+.result-card.is-revealed > :nth-child(5) { animation-delay: .24s; }
+.result-card.is-revealed > :nth-child(6) { animation-delay: .30s; }
+
+.quiz-progress {
+  margin-bottom: 24px;
+}
+
+.quiz-progress__top {
+  display: flex;
+  justify-content: space-between;
+  font-size: .85rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+  margin-bottom: 8px;
+}
+
+.quiz-progress__bar {
+  height: 9px;
+  border-radius: 999px;
+  background: var(--mint-bg);
+  overflow: hidden;
+}
+
+.quiz-progress__fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--teal);
+  transition: width .45s cubic-bezier(.22, 1, .36, 1);
+}
+
+.quiz-question {
+  margin: 0 0 22px;
+  font-size: clamp(1.18rem, 2.8vw, 1.45rem);
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+/* Pilihan Jawaban */
+.quiz-options {
+  display: grid;
+  gap: 12px;
+}
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 15px 18px;
+  text-align: left;
+  border-radius: 16px;
+  border: 1.5px solid var(--line);
+  background: var(--bg);
+  font-size: .96rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink);
+  transition: border-color .2s, background .2s, transform .15s;
+}
+
+.quiz-option:hover {
+  border-color: var(--teal);
+  background: var(--mint-bg);
+}
+
+.quiz-option:active {
+  transform: scale(.985);
+}
+
+.quiz-option.is-selected {
+  border-color: var(--teal);
+  background: var(--mint-bg);
+  box-shadow: 0 4px 12px rgba(15, 157, 135, .14);
+}
+
+.opt-letter {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: .86rem;
+  font-weight: 800;
+  color: var(--teal-dark);
+}
+
+.quiz-option.is-selected .opt-letter {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+
+:root[data-theme="dark"] .quiz-option.is-selected .opt-letter {
+  color: #08262c;
+}
+
+/* Navigasi Tombol Kuis */
+.quiz-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: transparent;
+  font-size: .92rem;
+  font-weight: 700;
+  color: var(--muted);
+  transition: border-color .2s, color .2s;
+}
+
+.btn-ghost:hover:not(:disabled) {
+  border-color: var(--teal);
+  color: var(--teal-dark);
+}
+
+.btn-ghost:disabled,
+.quiz-nav .btn:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ===== Kartu Hasil ===== */
+.result-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--mint-bg);
+  color: var(--teal-dark);
+  font-size: .82rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.result-title {
+  margin: 0 0 12px;
+  font-size: clamp(1.5rem, 3.6vw, 2.1rem);
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.result-desc {
+  margin: 0 0 24px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* Distribusi Skor 4 Bidang */
+.score-breakdown {
+  padding: 18px 20px;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+
+.score-breakdown h3 {
+  margin: 0 0 14px;
+  font-size: .96rem;
+  font-weight: 800;
+  color: var(--teal-dark);
+}
+
+.score-bars {
+  display: grid;
+  gap: 11px;
+}
+
+.score-row__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .84rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 5px;
+}
+
+.score-row__head span:last-child {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.score-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--mint-bg);
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width .6s cubic-bezier(.22, 1, .36, 1);
+}
+
+.score-fill--pribadi { background: #0f9d87; }
+.score-fill--sosial  { background: #e28624; }
+.score-fill--belajar { background: #2563eb; }
+.score-fill--karier  { background: #107e4e; }
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.result-panel {
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+
+.result-panel h3 {
+  margin: 0 0 10px;
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--teal-dark);
+}
+
+.result-panel ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.result-panel li {
+  font-size: .92rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* Kotak Rekomendasi Artikel */
+.result-recommend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: var(--mint-bg);
+  border: 1px solid var(--line);
+}
+
+.result-recommend small {
+  display: block;
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+  margin-bottom: 4px;
+}
+
+.result-recommend strong {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.result-actions {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Responsif */
+@media (max-width: 1080px) {
+  .hero--quiz { border-radius: 0 0 40px 40px; }
+}
+
+@media (max-width: 680px) {
+  .result-grid { grid-template-columns: 1fr; }
+  .result-recommend { flex-direction: column; align-items: flex-start; }
+  .quiz-nav .btn, .btn-ghost { padding: 11px 18px; font-size: .88rem; }
+}
+
+@media (max-width: 520px) {
+  .quiz-nav {
+    flex-wrap: wrap;
+  }
+
+  .result-recommend .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .result-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .result-actions .btn-ghost {
+    width: 100%;
+    justify-content: center;
+  }
+}

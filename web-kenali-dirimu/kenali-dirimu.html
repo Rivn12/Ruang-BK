@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="description" content="Kenali Dirimu – Ruang BK – Layanan Informasi &amp; Edukasi Bimbingan dan Konseling.">
+  <meta name="theme-color" content="#14a38b">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%2314a38b'/><circle cx='50' cy='36' r='12' fill='%23f6b64a'/></svg>">
+  <title>Kenali Dirimu – Ruang BK</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Ruang BK">
+  <meta property="og:title" content="Kenali Dirimu – Ruang BK">
+  <meta property="og:description" content="Kenali Dirimu – Ruang BK – Layanan Informasi &amp; Edukasi Bimbingan dan Konseling.">
+  <meta name="twitter:card" content="summary">
+<script>
+  try {
+    const t = localStorage.getItem('bk-theme');
+    if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="kenali-dirimu.css">
+<link rel="stylesheet" href="../scroll-animasi.css">
+
+  <link rel="stylesheet" href="../menu-animasi.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+<!-- Ikon (sprite) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="currentColor"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-news" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-face" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.7A8.4 8.4 0 1 1 21 11.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="../index.html" class="brand" aria-label="Ruang BK Beranda">
+      <svg class="brand__logo" viewBox="0 0 64 56" aria-hidden="true">
+        <circle cx="32" cy="12" r="9" fill="#f6b64a"/>
+        <path d="M32 54V22C25 15 12 14 3 17v33c9-3 22-2 29 4zM32 54V22c7-7 20-8 29-5v33c-9-3-22-2-29 4z" fill="#14a38b"/>
+        <path d="M32 50V26c-6-5-16-6-24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round"/>
+        <path d="M32 50V26c6-5 16-6 24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__name">Ruang BK</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Menu utama">
+      <a href="../index.html" class="nav__link"><svg><use href="#i-home"/></svg>Beranda</a>
+      <a href="../Tentang-bk.html" class="nav__link"><svg><use href="#i-book"/></svg>Tentang BK</a>
+      <a href="../layanan.html" class="nav__link"><svg><use href="#i-layers"/></svg>Layanan BK</a>
+      <a href="../web-materi-edukasi/materi-edukasi.html" class="nav__link"><svg><use href="#i-news"/></svg>Materi Edukasi</a>
+      <a href="kenali-dirimu.html" class="nav__link is-active" aria-current="page"><svg><use href="#i-face"/></svg>Kenali Dirimu</a>
+      <a href="../web-tanya-BK/tanya-BK.html" class="nav__link"><svg><use href="#i-chat"/></svg>Tanya BK</a>
+      <a href="../web-tentang-kami/tentang-kami.html" class="nav__link"><svg><use href="#i-users"/></svg>Tentang Kami</a>
+    </nav>
+
+    <div class="header__tools">
+      <button class="icon-btn icon-btn--pill" id="themeBtn" type="button" aria-label="Ganti ke mode gelap" aria-pressed="false">
+        <svg><use href="#i-moon"/></svg>
+      </button>
+      <span class="divider" aria-hidden="true"></span>
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Cari materi" aria-expanded="false" aria-controls="searchPanel">
+        <svg><use href="#i-search"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+  <!-- Panel Pencarian -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="search-panel__inner">
+      <div class="search-box">
+        <svg aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" id="searchInput" placeholder="Cari topik, bidang, atau artikel BK..." autocomplete="off" aria-label="Cari topik, bidang, atau artikel BK">
+        <button type="button" class="search-close" id="searchClose" aria-label="Tutup pencarian">
+          <svg><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="search-results" id="searchResults" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero hero--quiz">
+    <div class="quiz-hero__inner">
+      <div class="breadcrumb">
+        <a href="../index.html">Beranda</a>
+        <span aria-hidden="true">/</span>
+        <span>Kenali Dirimu</span>
+      </div>
+      <h1 class="quiz-title">Kenali <span>Dirimu</span></h1>
+      <p class="quiz-desc">
+        Jawab 8 pertanyaan singkat berikut dengan jujur untuk mengenali kekuatan utamamu, fokus pengembangan diri, serta rekomendasi materi BK yang paling sesuai untukmu saat ini.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ AREA KUIS INTERAKTIF ============ -->
+  <section class="section quiz-section">
+    <div class="quiz-card" id="quizBox">
+      <!-- Progress Bar -->
+      <div class="quiz-progress">
+        <div class="quiz-progress__top">
+          <span id="stepLabel">Pertanyaan 1 dari 8</span>
+          <span id="stepPercent">13%</span>
+        </div>
+        <div class="quiz-progress__bar">
+          <div class="quiz-progress__fill" id="progressFill" style="width: 12.5%"></div>
+        </div>
+      </div>
+
+      <!-- Pertanyaan -->
+      <h2 class="quiz-question" id="questionText">Memuat pertanyaan...</h2>
+
+      <!-- Pilihan Jawaban -->
+      <div class="quiz-options" id="optionsList"></div>
+
+      <!-- Navigasi Bawah -->
+      <div class="quiz-nav">
+        <button type="button" class="btn-ghost" id="prevBtn" disabled>Sebelumnya</button>
+        <button type="button" class="btn" id="nextBtn" disabled>Lanjut <svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+
+    <!-- ============ HASIL ANALISIS ============ -->
+    <div class="result-card" id="resultBox" hidden>
+      <span class="result-badge" id="resultBadge">Profil Potensi Dominan</span>
+      <h2 class="result-title" id="resultTitle">Judul Tipe</h2>
+      <p class="result-desc" id="resultDesc">Deskripsi lengkap hasil refleksi.</p>
+
+      <!-- Distribusi Skor 4 Bidang -->
+      <div class="score-breakdown" aria-label="Distribusi skor empat bidang">
+        <h3>Peta Kecenderungan 4 Bidang BK</h3>
+        <div class="score-bars" id="scoreBars"></div>
+      </div>
+
+      <div class="result-grid">
+        <div class="result-panel">
+          <h3>Kekuatan Utamamu</h3>
+          <ul id="resultStrengths"></ul>
+        </div>
+        <div class="result-panel">
+          <h3>Saran Pengembangan Diri</h3>
+          <ul id="resultAdvice"></ul>
+        </div>
+      </div>
+
+      <!-- Rekomendasi Artikel -->
+      <div class="result-recommend">
+        <div>
+          <small>Rekomendasi Bacaan Untukmu</small>
+          <strong id="recTitle">Judul Artikel</strong>
+        </div>
+        <a href="../web-materi-edukasi/materi-edukasi/mengenal-diri.html" class="btn" id="recLink">Baca Materi <svg><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" class="btn-ghost" id="copyResultBtn">
+          Salin Ringkasan Hasil
+        </button>
+        <a href="../web-tanya-BK/tanya-BK.html" class="btn-ghost">
+          Konsultasi ke Tanya BK
+        </a>
+        <button type="button" class="btn-ghost" id="retryBtn">
+          <svg><use href="#i-refresh"/></svg> Ulangi Tes Refleksi
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer__quote-bar">
+      <p class="footer__quote"><span aria-hidden="true">“</span><em>BK hadir untuk mendampingi, bukan menghakimi.”</em></p>
+    </div>
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="../index.html" class="brand" aria-label="Ruang BK Beranda">
+          <svg class="brand__logo" viewBox="0 0 64 56" aria-hidden="true">
+            <circle cx="32" cy="12" r="9" fill="#f6b64a" />
+            <path d="M32 54V22C25 15 12 14 3 17v33c9-3 22-2 29 4zM32 54V22c7-7 20-8 29-5v33c-9-3-22-2-29 4z" fill="#14a38b" />
+            <path d="M32 50V26c-6-5-16-6-24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round" />
+            <path d="M32 50V26c6-5 16-6 24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round" />
+          </svg>
+          <span class="brand__name">Ruang BK</span>
+        </a>
+        <p class="footer__brand-desc">Ruang digital Bimbingan dan Konseling untuk mengenal diri, memahami sesama, belajar efektif, dan merencanakan masa depan.</p>
+        <span class="footer__campus">Prodi BK · UNINDRA Jakarta</span>
+      </div>
+
+      <div class="footer__col">
+        <h3>Navigasi</h3>
+        <ul class="footer__links">
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="../Tentang-bk.html">Tentang BK</a></li>
+          <li><a href="../layanan.html">Layanan BK</a></li>
+          <li><a href="../web-materi-edukasi/materi-edukasi.html">Materi Edukasi</a></li>
+          <li><a href="../web-tentang-kami/tentang-kami.html">Tentang Kami</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Empat Bidang</h3>
+        <ul class="footer__links">
+          <li><a href="../web-Bidang-pribadi/bidang-pribadi.html">Bidang Pribadi</a></li>
+          <li><a href="../web-bidang-sosial/bidang-sosial.html">Bidang Sosial</a></li>
+          <li><a href="../web-bidang-belajar/bidang-belajar.html">Bidang Belajar</a></li>
+          <li><a href="../web-bidang-karier/bidang-karier.html">Bidang Karier</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Fitur Interaktif</h3>
+        <ul class="footer__links">
+          <li><a href="kenali-dirimu.html">Tes Kenali Dirimu</a></li>
+          <li><a href="../web-tanya-BK/tanya-BK.html">Konsultasi Tanya BK</a></li>
+          <li><a href="../web-materi-edukasi/materi-edukasi.html">Cari Artikel Edukasi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__bottom-inner">
+        <p>&copy; 2026 Ruang BK · Program Studi Bimbingan dan Konseling · Universitas Indraprasta PGRI Jakarta</p>
+        <p>Layanan Informasi &amp; Edukasi Bimbingan Konseling</p>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // Mode Gelap / Terang
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  function syncThemeUI() {
+    const isDark = root.dataset.theme === 'dark';
+    themeBtn.setAttribute('aria-pressed', String(isDark));
+    themeBtn.querySelector('use').setAttribute('href', isDark ? '#i-sun' : '#i-moon');
+  }
+  syncThemeUI();
+  themeBtn.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    syncThemeUI();
+    try { localStorage.setItem('bk-theme', next); } catch (e) {}
+  });
+
+  // Menu Mobile
+  const menuBtn = document.getElementById('menuBtn');
+  const nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.querySelector('use').setAttribute('href', open ? '#i-close' : '#i-menu');
+  });
+
+  // Data Pertanyaan Refleksi Diri (4 Kategori: pribadi, sosial, belajar, karier)
+  const questions = [
+    {
+      q: "Saat menghadapi masalah atau tekanan pikiran, hal apa yang paling sering kamu lakukan?",
+      options: [
+        { text: "Menenangkan diri sendiri dan merenungkan apa yang sebenarnya kurasakan.", cat: "pribadi" },
+        { text: "Bercerita kepada teman dekat atau orang yang kupercaya untuk bertukar pikiran.", cat: "sosial" },
+        { text: "Mencari informasi atau catatan langkah demi langkah untuk menyelesaikannya.", cat: "belajar" },
+        { text: "Langsung memikirkan target dan rencana tindakan agar masalah cepat tuntas.", cat: "karier" }
+      ]
+    },
+    {
+      q: "Kegiatan apa yang paling membuatmu bersemangat di lingkungan sekolah atau kampus?",
+      options: [
+        { text: "Mengikuti kegiatan pengembangan diri, jurnal refleksi, atau hobi pribadi.", cat: "pribadi" },
+        { text: "Berdiskusi kelompok, kepanitiaan, atau membantu teman yang kesulitan.", cat: "sosial" },
+        { text: "Mempelajari materi baru, merangkum pelajaran, atau memecahkan soal menantang.", cat: "belajar" },
+        { text: "Mengikuti seminar profesi, lomba karya, atau merancang proyek masa depan.", cat: "karier" }
+      ]
+    },
+    {
+      q: "Ketika ada teman di kelompokmu yang berbeda pendapat, sikapmu biasanya...",
+      options: [
+        { text: "Menjaga ketenangan emosi diri sendiri agar tidak ikut terbawa suasana panas.", cat: "pribadi" },
+        { text: "Menjadi penengah dan mendengarkan sudut pandang kedua belah pihak.", cat: "sosial" },
+        { text: "Mencari data atau fakta paling logis untuk menyatukan perbedaan tersebut.", cat: "belajar" },
+        { text: "Mengajak fokus pada tujuan akhir agar tugas kelompok selesai tepat waktu.", cat: "karier" }
+      ]
+    },
+    {
+      q: "Hal apa yang saat ini paling ingin kamu tingkatkan dalam dirimu?",
+      options: [
+        { text: "Kepercayaan diri dan kemampuan mengelola stres sehari-hari.", cat: "pribadi" },
+        { text: "Keberanian berkomunikasi asertif dan memperluas lingkaran pertemanan sehat.", cat: "sosial" },
+        { text: "Fokus belajar, manajemen waktu, dan mengurangi kebiasaan menunda tugas.", cat: "belajar" },
+        { text: "Kejelasan arah jurusan kuliah, bakat utama, dan kesiapan dunia kerja.", cat: "karier" }
+      ]
+    },
+    {
+      q: "Jika diberi waktu luang 2 jam tanpa gangguan, kamu lebih memilih...",
+      options: [
+        { text: "Istirahat berkualitas sambil mengevaluasi hal-hal yang sudah kulalui minggu ini.", cat: "pribadi" },
+        { text: "Mengobrol santai bersama sahabat atau ikut kegiatan komunitas.", cat: "sosial" },
+        { text: "Membaca buku, menonton video edukasi, atau merapikan catatan belajar.", cat: "belajar" },
+        { text: "Melatih skill baru (desain, menulis, coding, public speaking) untuk portofolio.", cat: "karier" }
+      ]
+    },
+    {
+      q: "Menurut teman-teman di sekitarmu, kelebihan apa yang paling menonjol darimu?",
+      options: [
+        { text: "Tenang, jujur pada diri sendiri, dan tidak mudah ikut-ikutan arus.", cat: "pribadi" },
+        { text: "Ramah, mudah berempati, dan enak diajak berdiskusi.", cat: "sosial" },
+        { text: "Teliti, terstruktur, dan cepat memahami konsep pelajaran baru.", cat: "belajar" },
+        { text: "Punya visi jelas, inisiatif tinggi, dan bertanggung jawab pada target.", cat: "karier" }
+      ]
+    },
+    {
+      q: "Saat menerima tugas besar dengan tenggat waktu seminggu, strategimu adalah...",
+      options: [
+        { text: "Mengatur suasana hati dulu agar tidak panik sebelum mulai mengerjakan.", cat: "pribadi" },
+        { text: "Berdiskusi dengan teman sekelas untuk menyamakan pemahaman tugas.", cat: "sosial" },
+        { text: "Membagi tugas menjadi bagian-bagian kecil dan menjadwalkannya per hari.", cat: "belajar" },
+        { text: "Mengerjakan lebih awal agar hasilnya maksimal dan bisa jadi nilai plus.", cat: "karier" }
+      ]
+    },
+    {
+      q: "Harapan terbesar kamu setelah membaca informasi di Ruang BK adalah...",
+      options: [
+        { text: "Lebih mengenal potensi unik dan berdamai dengan kekurangan diri.", cat: "pribadi" },
+        { text: "Membangun hubungan sosial yang hangat, suportif, dan bebas perundungan.", cat: "sosial" },
+        { text: "Menemukan metode belajar yang paling efektif dan konsisten.", cat: "belajar" },
+        { text: "Memantapkan langkah studi lanjut dan persiapan karier masa depan.", cat: "karier" }
+      ]
+    }
+  ];
+
+  // Profil Hasil Berdasarkan Kategori Dominan
+  const profiles = {
+    pribadi: {
+      badge: "Dominan Bidang Pribadi · Si Reflektif & Sadar Diri",
+      title: "Kamu Punya Kesadaran Diri yang Kuat",
+      desc: "Kamu cenderung peka terhadap perasaan sendiri dan menghargai ketenangan batin. Kamu tidak suka terburu-buru ikut arus dan selalu berusaha memahami makna di balik setiap pengalaman.",
+      strengths: [
+        "Mampu mengenali perubahan emosi dan kebutuhan diri sendiri.",
+        "Memiliki prinsip pribadi yang kuat dan tidak mudah terpengaruh lingkungan negatif.",
+        "Pendengar yang bijak bagi diri sendiri maupun orang terdekat."
+      ],
+      advice: [
+        "Terus latih kepercayaan diri untuk menyuarakan pendapatmu di forum yang lebih luas.",
+        "Jangan ragu berbagi cerita dengan guru BK atau sahabat saat beban pikiran terasa penuh.",
+        "Ubah hasil perenunganmu menjadi langkah aksi kecil setiap hari."
+      ],
+      recTitle: "Mengapa Mengenal Diri Sendiri Itu Penting?",
+      recLink: "../web-materi-edukasi/materi-edukasi/mengenal-diri.html"
+    },
+    sosial: {
+      badge: "Dominan Bidang Sosial · Si Empatik & Komunikatif",
+      title: "Kamu Punya Kepekaan Sosial yang Hangat",
+      desc: "Kekuatan utamamu terletak pada kemampuan membangun hubungan yang harmonis, berempati pada sesama, dan menciptakan suasana nyaman di dalam kelompok maupun pertemanan.",
+      strengths: [
+        "Mudah beradaptasi dan menghargai perbedaan karakter orang lain.",
+        "Mampu menjadi jembatan komunikasi saat terjadi kesalahpahaman.",
+        "Peduli pada kenyamanan dan keamanan lingkungan pertemanan."
+      ],
+      advice: [
+        "Tetap jaga batasan pribadi yang sehat (healthy boundaries) agar tidak kelelahan membantu orang lain.",
+        "Berani menerapkan komunikasi asertif saat menolak ajakan yang kurang tepat.",
+        "Manfaatkan kemampuan komunikasimu dalam organisasi atau kegiatan kepemimpinan."
+      ],
+      recTitle: "Pertemanan Sehat dan Komunikasi Positif",
+      recLink: "../web-materi-edukasi/materi-edukasi/pertemanan-sehat.html"
+    },
+    belajar: {
+      badge: "Dominan Bidang Belajar · Si Analitis & Terstruktur",
+      title: "Kamu Punya Potensi Pembelajar yang Tangguh",
+      desc: "Kamu menyukai kejelasan, pola kerja yang teratur, dan rasa ingin tahu untuk memahami suatu hal secara mendalam. Dengan metode yang tepat, kamu mampu meraih hasil akademik secara konsisten.",
+      strengths: [
+        "Terbiasa berpikir runtut sebelum mengambil keputusan.",
+        "Mampu menyusun strategi belajar dan memecah masalah menjadi bagian terukur.",
+        "Memiliki rasa ingin tahu tinggi terhadap pengetahuan baru."
+      ],
+      advice: [
+        "Hindari perfeksionisme berlebihan yang justru memicu kebiasaan menunda pekerjaan.",
+        "Gunakan teknik jeda istirahat (seperti Pomodoro) agar pikiran tetap segar.",
+        "Imbangi belajar mandiri dengan diskusi aktif bersama teman."
+      ],
+      recTitle: "Menemukan Gaya Belajar yang Paling Efektif",
+      recLink: "../web-materi-edukasi/materi-edukasi/gaya-belajar.html"
+    },
+    karier: {
+      badge: "Dominan Bidang Karier · Si Visioner & Berorientasi Tujuan",
+      title: "Kamu Punya Arah Masa Depan yang Jelas",
+      desc: "Kamu memiliki dorongan kuat untuk bertumbuh, menyukai tantangan baru, dan terbiasa memikirkan langkah jangka panjang demi menyiapkan studi lanjut maupun dunia kerja.",
+      strengths: [
+        "Berorientasi pada solusi, target, dan pengembangan keterampilan nyata.",
+        "Memiliki inisiatif tinggi untuk mencoba pengalaman baru.",
+        "Cepat melihat peluang pengembangan potensi diri."
+      ],
+      advice: [
+        "Pastikan pilihan jurusan atau kariermu tetap selaras dengan minat pribadi, bukan sekadar tren.",
+        "Mulai dokumentasikan setiap proyek dan pengalaman ke dalam portofolio sederhana.",
+        "Tetap luangkan waktu untuk istirahat dan menjaga keseimbangan emosi."
+      ],
+      recTitle: "Memilih Jurusan Kuliah Sesuai Potensi",
+      recLink: "../web-materi-edukasi/materi-edukasi/jurusan-kuliah.html"
+    }
+  };
+
+  let currentIdx = 0;
+  const answers = new Array(questions.length).fill(null);
+
+  const stepLabel = document.getElementById('stepLabel');
+  const stepPercent = document.getElementById('stepPercent');
+  const progressFill = document.getElementById('progressFill');
+  const questionText = document.getElementById('questionText');
+  const optionsList = document.getElementById('optionsList');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const quizBox = document.getElementById('quizBox');
+  const resultBox = document.getElementById('resultBox');
+
+  function renderQuestion(animate = true) {
+    const item = questions[currentIdx];
+    const pct = Math.round(((currentIdx + 1) / questions.length) * 100);
+
+    stepLabel.textContent = `Pertanyaan ${currentIdx + 1} dari ${questions.length}`;
+    stepPercent.textContent = `${pct}%`;
+    progressFill.style.width = `${pct}%`;
+    questionText.textContent = item.q;
+
+    if (animate) {
+      questionText.classList.remove('is-entering');
+      void questionText.offsetWidth;
+      questionText.classList.add('is-entering');
+    }
+
+    optionsList.replaceChildren();
+    item.options.forEach((opt, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      const isSelected = answers[currentIdx] === opt.cat;
+      btn.className = 'quiz-option' + (isSelected ? ' is-selected' : '');
+      btn.setAttribute('aria-pressed', String(isSelected));
+      if (animate) btn.classList.add('is-entering');
+      const letter = document.createElement('span');
+      letter.className = 'opt-letter';
+      letter.textContent = String.fromCharCode(65 + i);
+      const label = document.createElement('span');
+      label.textContent = opt.text;
+      btn.append(letter, label);
+      btn.addEventListener('click', () => {
+        answers[currentIdx] = opt.cat;
+        renderQuestion(false);
+      });
+      optionsList.appendChild(btn);
+    });
+
+    prevBtn.disabled = currentIdx === 0;
+    nextBtn.disabled = answers[currentIdx] === null;
+    nextBtn.replaceChildren(
+      document.createTextNode(currentIdx === questions.length - 1 ? 'Lihat Hasilku ' : 'Lanjut ')
+    );
+    const nextIcon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    const nextUse = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+    nextUse.setAttribute('href', '#i-arrow');
+    nextIcon.appendChild(nextUse);
+    nextBtn.appendChild(nextIcon);
+  }
+
+  function showResult() {
+    const counts = { pribadi: 0, sosial: 0, belajar: 0, karier: 0 };
+    answers.forEach(cat => { if (cat) counts[cat]++; });
+
+    const topCat = Object.keys(counts).reduce((a, b) => counts[a] >= counts[b] ? a : b);
+    const data = profiles[topCat];
+
+    document.getElementById('resultBadge').textContent = data.badge;
+    document.getElementById('resultTitle').textContent = data.title;
+    document.getElementById('resultDesc').textContent = data.desc;
+
+    // Render grafik distribusi skor 4 bidang
+    const scoreLabels = [
+      { key: 'pribadi', label: 'Bidang Pribadi' },
+      { key: 'sosial',  label: 'Bidang Sosial' },
+      { key: 'belajar', label: 'Bidang Belajar' },
+      { key: 'karier',  label: 'Bidang Karier' }
+    ];
+    const scoreBars = document.getElementById('scoreBars');
+    scoreBars.replaceChildren();
+    scoreLabels.forEach((item) => {
+      const pct = Math.round((counts[item.key] / questions.length) * 100);
+      const row = document.createElement('div');
+      row.className = 'score-row';
+      const head = document.createElement('div');
+      head.className = 'score-row__head';
+      const nameSpan = document.createElement('span');
+      nameSpan.textContent = item.label;
+      const valSpan = document.createElement('span');
+      valSpan.textContent = `${pct}% (${counts[item.key]}/${questions.length})`;
+      head.append(nameSpan, valSpan);
+
+      const track = document.createElement('div');
+      track.className = 'score-track';
+      const fill = document.createElement('div');
+      fill.className = `score-fill score-fill--${item.key}`;
+      fill.style.width = `${pct}%`;
+      track.appendChild(fill);
+
+      row.append(head, track);
+      scoreBars.appendChild(row);
+    });
+
+    const copyResultBtn = document.getElementById('copyResultBtn');
+    if (copyResultBtn) {
+      copyResultBtn.dataset.summary = `Hasil Refleksi Kenali Dirimu (Ruang BK)\n${data.badge}\n${data.title}\nSkor: Pribadi ${Math.round((counts.pribadi / questions.length) * 100)}%, Sosial ${Math.round((counts.sosial / questions.length) * 100)}%, Belajar ${Math.round((counts.belajar / questions.length) * 100)}%, Karier ${Math.round((counts.karier / questions.length) * 100)}%`;
+    }
+
+    const strList = document.getElementById('resultStrengths');
+    strList.replaceChildren(...data.strengths.map(text => {
+      const li = document.createElement('li');
+      li.textContent = text;
+      return li;
+    }));
+
+    const advList = document.getElementById('resultAdvice');
+    advList.replaceChildren(...data.advice.map(text => {
+      const li = document.createElement('li');
+      li.textContent = text;
+      return li;
+    }));
+
+    document.getElementById('recTitle').textContent = data.recTitle;
+    document.getElementById('recLink').href = data.recLink;
+
+    quizBox.hidden = true;
+    resultBox.classList.remove('is-revealed');
+    void resultBox.offsetWidth;
+    resultBox.hidden = false;
+    resultBox.classList.add('is-revealed');
+    resultBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  prevBtn.addEventListener('click', () => {
+    if (currentIdx > 0) {
+      currentIdx--;
+      renderQuestion();
+    }
+  });
+
+  nextBtn.addEventListener('click', () => {
+    if (answers[currentIdx] === null) return;
+    if (currentIdx < questions.length - 1) {
+      currentIdx++;
+      renderQuestion();
+    } else {
+      showResult();
+    }
+  });
+
+  const copyResultBtn = document.getElementById('copyResultBtn');
+  if (copyResultBtn) {
+    copyResultBtn.addEventListener('click', async () => {
+      const text = copyResultBtn.dataset.summary || document.getElementById('resultTitle').textContent;
+      let ok = false;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {}
+      }
+      copyResultBtn.textContent = ok ? 'Ringkasan Disalin!' : 'Salin Manual dari Layar';
+      window.setTimeout(() => { copyResultBtn.textContent = 'Salin Ringkasan Hasil'; }, 2200);
+    });
+  }
+
+  document.getElementById('retryBtn').addEventListener('click', () => {
+    answers.fill(null);
+    currentIdx = 0;
+    resultBox.hidden = true;
+    resultBox.classList.remove('is-revealed');
+    quizBox.hidden = false;
+    renderQuestion();
+  });
+
+  renderQuestion();
+</script>
+
+  <script src="../scroll-animasi.js"></script>
+  <script src="../search.js"></script>
+  <script src="../menu-animasi.js"></script>
+</body>
+</html>

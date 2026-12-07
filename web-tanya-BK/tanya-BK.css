@@ -1,0 +1,488 @@
+/* ===== Hero Tanya BK ===== */
+.hero--tanya {
+  padding: 36px 20px 42px;
+  text-align: center;
+}
+
+.tanya-hero__inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-size: .86rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--teal-dark); }
+.breadcrumb a:hover { text-decoration: underline; }
+
+.tanya-title {
+  margin: 0 0 14px;
+  font-size: clamp(2.1rem, 7.5vw, 3.4rem);
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -.02em;
+  line-height: 1.12;
+}
+.tanya-title span { color: var(--teal); }
+
+.tanya-desc {
+  margin: 0 auto;
+  max-width: 54ch;
+  font-size: clamp(.94rem, 3.6vw, 1.05rem);
+  font-weight: 500;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ===== Layout 2 Kolom ===== */
+.tanya-section {
+  padding-top: 28px;
+  padding-bottom: 52px;
+}
+
+.tanya-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* ===== Kartu Formulir ===== */
+.form-card {
+  padding: clamp(22px, 3.5vw, 34px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.form-head {
+  margin-bottom: 20px;
+}
+.form-head h2 {
+  margin: 0 0 6px;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.form-head p {
+  margin: 0;
+  font-size: .92rem;
+  color: var(--muted);
+}
+
+/* Toggle Anonim */
+.anon-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  background: var(--mint-bg);
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+.anon-box input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.anon-switch {
+  flex: none;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  background: #b9d6d1;
+  position: relative;
+  transition: background .25s;
+}
+.anon-switch::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform .25s;
+}
+.anon-box input:checked + .anon-switch {
+  background: var(--teal);
+}
+.anon-box input:checked + .anon-switch::after {
+  transform: translateX(20px);
+}
+.anon-text strong {
+  display: block;
+  font-size: .94rem;
+  color: var(--teal-dark);
+}
+.anon-text small {
+  display: block;
+  font-size: .82rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+/* Field Input */
+.field-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+.field label {
+  display: block;
+  font-size: .88rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 7px;
+}
+.req { color: #d94848; }
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 13px;
+  border: 1.5px solid var(--line);
+  background: var(--bg);
+  font: inherit;
+  font-size: .94rem;
+  color: var(--ink);
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(15, 157, 135, .14);
+}
+.field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.field-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-top: 6px;
+}
+
+.field-hint {
+  display: block;
+  margin-top: 0;
+  font-size: .84rem;
+  font-weight: 600;
+  color: #d94848;
+  min-height: 1.2em;
+}
+
+.char-count {
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.char-count.is-ok {
+  color: var(--teal-dark);
+}
+
+.btn--full {
+  width: 100%;
+  justify-content: center;
+  margin-top: 4px;
+}
+.btn--full:disabled {
+  opacity: .7;
+  cursor: wait;
+  transform: none;
+}
+
+/* Kotak Sukses */
+.success-box {
+  text-align: center;
+  padding: 24px 12px;
+}
+.success-icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: var(--mint-bg);
+  color: var(--teal);
+}
+.success-icon svg { width: 30px; height: 30px; }
+.success-box h3 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.success-box p {
+  margin: 0 auto 18px;
+  max-width: 44ch;
+  font-size: .95rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.ticket-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 12px;
+  padding: 12px 18px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  background: var(--mint-bg);
+  border: 1px dashed var(--teal);
+  font-size: .9rem;
+  color: var(--teal-dark);
+}
+
+.btn-copy-ticket {
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--teal);
+  background: var(--surface);
+  color: var(--teal-dark);
+  font-size: .78rem;
+  font-weight: 700;
+  transition: background .2s, color .2s;
+}
+
+.btn-copy-ticket:hover {
+  background: var(--teal);
+  color: #fff;
+}
+
+.ticket-meta {
+  margin: 0 auto 18px;
+  font-size: .84rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: transparent;
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
+/* ===== Kolom Kanan (Privasi & FAQ) ===== */
+.info-side {
+  display: grid;
+  gap: 20px;
+}
+
+.privacy-card,
+.faq-card {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.privacy-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.privacy-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--mint-bg);
+  color: var(--teal);
+}
+.privacy-icon svg { width: 22px; height: 22px; }
+.privacy-head h3,
+.faq-card h3 {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.privacy-card p {
+  margin: 0 0 14px;
+  font-size: .92rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.privacy-list {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 7px;
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--teal-dark);
+}
+
+/* FAQ Accordion */
+.faq-card h3 { margin-bottom: 14px; }
+
+.faq-item {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+.faq-item:last-child { padding-bottom: 0; }
+
+.faq-item summary {
+  font-size: .93rem;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--teal);
+}
+.faq-item[open] summary::after { content: "−"; }
+
+.faq-item p {
+  margin: 8px 0 0;
+  font-size: .88rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* Responsif */
+@media (max-width: 1080px) {
+  .hero--tanya { border-radius: 0 0 40px 40px; }
+}
+@media (max-width: 860px) {
+  .tanya-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* Honeypot anti-bot (tersembunyi dari pengguna manusia) */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Kartu Rujukan Bantuan Darurat (Etika BK) */
+.crisis-card {
+  padding: 22px 24px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #fff6ea 0%, #fffaf4 100%);
+  border: 1px solid #f4d5a8;
+  box-shadow: var(--shadow);
+}
+
+:root[data-theme="dark"] .crisis-card {
+  background: linear-gradient(135deg, #25201a 0%, var(--surface) 100%);
+  border-color: rgba(246, 182, 74, .32);
+}
+
+.crisis-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: #9a4d08;
+}
+
+:root[data-theme="dark"] .crisis-card h3 {
+  color: #f7bf63;
+}
+
+.crisis-card p {
+  margin: 0 0 12px;
+  font-size: .88rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.crisis-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.crisis-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: .84rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.crisis-list strong {
+  color: var(--teal-dark);
+  font-weight: 800;
+}
+
+@media (max-width: 480px) {
+  .privacy-card,
+  .crisis-card,
+  .faq-card {
+    padding: 18px;
+  }
+}

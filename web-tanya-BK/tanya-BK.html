@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="description" content="Tanya BK – Ruang BK – Layanan Informasi &amp; Edukasi Bimbingan dan Konseling.">
+  <meta name="theme-color" content="#14a38b">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%2314a38b'/><circle cx='50' cy='36' r='12' fill='%23f6b64a'/></svg>">
+  <title>Tanya BK – Ruang BK</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Ruang BK">
+  <meta property="og:title" content="Tanya BK – Ruang BK">
+  <meta property="og:description" content="Tanya BK – Ruang BK – Layanan Informasi &amp; Edukasi Bimbingan dan Konseling.">
+  <meta name="twitter:card" content="summary">
+<script>
+  try {
+    const t = localStorage.getItem('bk-theme');
+    if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+  } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="tanya-BK.css">
+<link rel="stylesheet" href="../scroll-animasi.css">
+
+  <link rel="stylesheet" href="../menu-animasi.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+<!-- Ikon (sprite) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="currentColor"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-news" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-face" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.7A8.4 8.4 0 1 1 21 11.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="../index.html" class="brand" aria-label="Ruang BK Beranda">
+      <svg class="brand__logo" viewBox="0 0 64 56" aria-hidden="true">
+        <circle cx="32" cy="12" r="9" fill="#f6b64a"/>
+        <path d="M32 54V22C25 15 12 14 3 17v33c9-3 22-2 29 4zM32 54V22c7-7 20-8 29-5v33c-9-3-22-2-29 4z" fill="#14a38b"/>
+        <path d="M32 50V26c-6-5-16-6-24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round"/>
+        <path d="M32 50V26c6-5 16-6 24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__name">Ruang BK</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Menu utama">
+      <a href="../index.html" class="nav__link"><svg><use href="#i-home"/></svg>Beranda</a>
+      <a href="../Tentang-bk.html" class="nav__link"><svg><use href="#i-book"/></svg>Tentang BK</a>
+      <a href="../layanan.html" class="nav__link"><svg><use href="#i-layers"/></svg>Layanan BK</a>
+      <a href="../web-materi-edukasi/materi-edukasi.html" class="nav__link"><svg><use href="#i-news"/></svg>Materi Edukasi</a>
+      <a href="../web-kenali-dirimu/kenali-dirimu.html" class="nav__link"><svg><use href="#i-face"/></svg>Kenali Dirimu</a>
+      <a href="tanya-BK.html" class="nav__link is-active" aria-current="page"><svg><use href="#i-chat"/></svg>Tanya BK</a>
+      <a href="../web-tentang-kami/tentang-kami.html" class="nav__link"><svg><use href="#i-users"/></svg>Tentang Kami</a>
+    </nav>
+
+    <div class="header__tools">
+      <button class="icon-btn icon-btn--pill" id="themeBtn" type="button" aria-label="Ganti ke mode gelap" aria-pressed="false">
+        <svg><use href="#i-moon"/></svg>
+      </button>
+      <span class="divider" aria-hidden="true"></span>
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="Cari materi" aria-expanded="false" aria-controls="searchPanel">
+        <svg><use href="#i-search"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+  <!-- Panel Pencarian -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="search-panel__inner">
+      <div class="search-box">
+        <svg aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" id="searchInput" placeholder="Cari topik, bidang, atau artikel BK..." autocomplete="off" aria-label="Cari topik, bidang, atau artikel BK">
+        <button type="button" class="search-close" id="searchClose" aria-label="Tutup pencarian">
+          <svg><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="search-results" id="searchResults" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero hero--tanya">
+    <div class="tanya-hero__inner">
+      <div class="breadcrumb">
+        <a href="../index.html">Beranda</a>
+        <span aria-hidden="true">/</span>
+        <span>Tanya BK</span>
+      </div>
+      <h1 class="tanya-title">Tanya <span>BK</span></h1>
+      <p class="tanya-desc">
+        Punya pertanyaan seputar jurusan, kesulitan belajar, pertemanan, atau hal yang sedang membebani pikiranmu? Sampaikan ceritamu dengan aman dan nyaman di sini.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ KONTEN UTAMA (FORM + SIDEBAR INFO) ============ -->
+  <section class="section tanya-section">
+    <div class="tanya-layout">
+
+      <!-- Kolom Kiri: Formulir Konsultasi -->
+      <div class="form-card">
+        <form id="tanyaForm" novalidate>
+          <div class="form-head">
+            <h2>Kirim Pertanyaan atau Cerita</h2>
+            <p>Pilih mode pengiriman sesuai kenyamananmu.</p>
+          </div>
+
+          <!-- Toggle Anonim -->
+          <label class="anon-box" for="anonCheck">
+            <input type="checkbox" id="anonCheck">
+            <span class="anon-switch" aria-hidden="true"></span>
+            <span class="anon-text">
+              <strong>Kirim Secara Anonim</strong>
+              <small>Identitas nama &amp; kelas tidak perlu diisi jika ingin menjaga privasi penuh.</small>
+            </span>
+          </label>
+
+          <!-- Identitas (Disembunyikan jika mode Anonim aktif) -->
+          <div class="identity-fields" id="identityFields">
+            <div class="field-row">
+              <div class="field">
+                <label for="namaInput">Nama Panggilan / Lengkap</label>
+                <input type="text" id="namaInput" maxlength="80" autocomplete="name" placeholder="Contoh: Raka Pratama">
+              </div>
+              <div class="field">
+                <label for="kelasInput">Kelas / Status</label>
+                <input type="text" id="kelasInput" maxlength="40" placeholder="Contoh: XI IPA 2 / Mahasiswa">
+              </div>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="bidangSelect">Bidang Topik <span class="req">*</span></label>
+              <select id="bidangSelect" required>
+                <option value="">-- Pilih Bidang Masalah --</option>
+                <option value="Pribadi">Bidang Pribadi (Emosi, Percaya Diri, Stres)</option>
+                <option value="Sosial">Bidang Sosial (Pertemanan, Keluarga, Bullying)</option>
+                <option value="Belajar">Bidang Belajar (Fokus, Manajemen Waktu, Tugas)</option>
+                <option value="Karier">Bidang Karier (Minat Bakat, Jurusan Kuliah, Kerja)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="responSelect">Bentuk Tindak Lanjut</label>
+              <select id="responSelect">
+                <option value="Balasan Tertulis (Email/WA)">Balasan Tertulis (Email / WhatsApp)</option>
+                <option value="Konseling Tatap Muka">Jadwalkan Konseling Tatap Muka</option>
+                <option value="Cukup Bercerita (Tanpa Balasan)">Hanya Ingin Bercerita (Tanpa Balasan)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" id="kontakField">
+            <label for="kontakInput">Kontak Balasan (Email / No. WhatsApp)</label>
+            <input type="text" id="kontakInput" maxlength="100" placeholder="Isi jika ingin menerima balasan langsung dari Guru BK">
+          </div>
+
+          <div class="field">
+            <label for="pesanInput">Cerita atau Pertanyaanmu <span class="req">*</span></label>
+            <textarea id="pesanInput" rows="5" maxlength="2000" placeholder="Tuliskan apa yang sedang kamu rasakan atau tanyakan secara terbuka..." required></textarea>
+            <div class="field-meta">
+              <small class="field-hint" id="formError" role="alert"></small>
+              <small class="char-count" id="charCount">0 / 2000 karakter (min. 10)</small>
+            </div>
+          </div>
+
+          <!-- Field honeypot anti-bot -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="websiteHp">Kosongkan kolom ini</label>
+            <input type="text" id="websiteHp" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button type="submit" class="btn btn--full" id="submitBtn">
+            <span id="submitBtnLabel">Kirim ke Ruang BK</span> <svg><use href="#i-send"/></svg>
+          </button>
+        </form>
+
+        <!-- Kotak Sukses Terkirim -->
+        <div class="success-box" id="successBox" hidden>
+          <div class="success-icon"><svg><use href="#i-check"/></svg></div>
+          <h3>Pesanmu Berhasil Tercatat</h3>
+          <p>Terima kasih sudah berani bercerita. Pesanmu akan ditinjau secara rahasia oleh tim Konselor / Guru BK.</p>
+          <div class="ticket-badge">
+            <span>Kode Tiket Referensi:</span>
+            <strong id="ticketCode">BK-2026-000</strong>
+            <button type="button" class="btn-copy-ticket" id="copyTicketBtn">Salin Kode</button>
+          </div>
+          <p class="ticket-meta" id="ticketMeta">Simpan kode referensi ini untuk tindak lanjut bersama Guru BK.</p>
+          <div class="success-actions">
+            <button type="button" class="btn-ghost" id="resetFormBtn">Kirim Pertanyaan Lain</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kolom Kanan: Info Privasi & FAQ -->
+      <aside class="info-side">
+        <div class="privacy-card">
+          <div class="privacy-head">
+            <span class="privacy-icon"><svg><use href="#i-shield"/></svg></span>
+            <h3>Jaminan Asas Kerahasiaan</h3>
+          </div>
+          <p>
+            Dalam kode etik Bimbingan dan Konseling, setiap cerita dan identitas konseli dijaga kerahasiaannya. Kamu bebas bercerita tanpa takut dihakimi atau disebarluaskan.
+          </p>
+          <ul class="privacy-list">
+            <li>Mendengarkan dengan empati &amp; objektif</li>
+            <li>Tidak menghakimi pilihan atau perasaanmu</li>
+            <li>Pendampingan solusi sesuai kebutuhanmu</li>
+          </ul>
+        </div>
+
+        <div class="crisis-card" aria-label="Informasi bantuan darurat">
+          <h3>Butuh Bantuan Darurat Segera?</h3>
+          <p>
+            Layanan Tanya BK ditujukan untuk konsultasi non-darurat. Bila kamu atau temanmu sedang dalam kondisi krisis atau bahaya mendesak, segera hubungi layanan resmi berikut:
+          </p>
+          <ul class="crisis-list">
+            <li><span>Layanan Kesehatan Jiwa Kemenkes</span><strong>119 ext. 8</strong></li>
+            <li><span>Layanan SAPA (Perlindungan Anak)</span><strong>129</strong></li>
+            <li><span>Pendampingan Langsung</span><strong>Guru BK / Orang Tepercaya</strong></li>
+          </ul>
+        </div>
+
+        <div class="faq-card">
+          <h3>Pertanyaan yang Sering Diajukan</h3>
+          <details class="faq-item" open>
+            <summary>Apakah layanan Tanya BK ini berbayar?</summary>
+            <p>Tidak. Seluruh layanan informasi dan konsultasi dasar di Ruang BK gratis bagi siswa maupun mahasiswa.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Berapa lama pertanyaan saya akan dibalas?</summary>
+            <p>Pertanyaan umumnya direspons dalam 1×24 jam pada hari kerja apabila kamu mencantumkan kontak balasan.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Bolehkah saya bercerita tanpa menyebutkan nama?</summary>
+            <p>Tentu saja. Aktifkan tombol <strong>Kirim Secara Anonim</strong> di atas formulir sebelum mengirimkan ceritamu.</p>
+          </details>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer__quote-bar">
+      <p class="footer__quote"><span aria-hidden="true">“</span><em>BK hadir untuk mendampingi, bukan menghakimi.”</em></p>
+    </div>
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="../index.html" class="brand" aria-label="Ruang BK Beranda">
+          <svg class="brand__logo" viewBox="0 0 64 56" aria-hidden="true">
+            <circle cx="32" cy="12" r="9" fill="#f6b64a" />
+            <path d="M32 54V22C25 15 12 14 3 17v33c9-3 22-2 29 4zM32 54V22c7-7 20-8 29-5v33c-9-3-22-2-29 4z" fill="#14a38b" />
+            <path d="M32 50V26c-6-5-16-6-24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round" />
+            <path d="M32 50V26c6-5 16-6 24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round" />
+          </svg>
+          <span class="brand__name">Ruang BK</span>
+        </a>
+        <p class="footer__brand-desc">Ruang digital Bimbingan dan Konseling untuk mengenal diri, memahami sesama, belajar efektif, dan merencanakan masa depan.</p>
+        <span class="footer__campus">Prodi BK · UNINDRA Jakarta</span>
+      </div>
+
+      <div class="footer__col">
+        <h3>Navigasi</h3>
+        <ul class="footer__links">
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="../Tentang-bk.html">Tentang BK</a></li>
+          <li><a href="../layanan.html">Layanan BK</a></li>
+          <li><a href="../web-materi-edukasi/materi-edukasi.html">Materi Edukasi</a></li>
+          <li><a href="../web-tentang-kami/tentang-kami.html">Tentang Kami</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Empat Bidang</h3>
+        <ul class="footer__links">
+          <li><a href="../web-Bidang-pribadi/bidang-pribadi.html">Bidang Pribadi</a></li>
+          <li><a href="../web-bidang-sosial/bidang-sosial.html">Bidang Sosial</a></li>
+          <li><a href="../web-bidang-belajar/bidang-belajar.html">Bidang Belajar</a></li>
+          <li><a href="../web-bidang-karier/bidang-karier.html">Bidang Karier</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Fitur Interaktif</h3>
+        <ul class="footer__links">
+          <li><a href="../web-kenali-dirimu/kenali-dirimu.html">Tes Kenali Dirimu</a></li>
+          <li><a href="tanya-BK.html">Konsultasi Tanya BK</a></li>
+          <li><a href="../web-materi-edukasi/materi-edukasi.html">Cari Artikel Edukasi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__bottom-inner">
+        <p>&copy; 2026 Ruang BK · Program Studi Bimbingan dan Konseling · Universitas Indraprasta PGRI Jakarta</p>
+        <p>Layanan Informasi &amp; Edukasi Bimbingan Konseling</p>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // Mode Gelap / Terang
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  function syncThemeUI() {
+    const isDark = root.dataset.theme === 'dark';
+    themeBtn.setAttribute('aria-pressed', String(isDark));
+    themeBtn.querySelector('use').setAttribute('href', isDark ? '#i-sun' : '#i-moon');
+  }
+  syncThemeUI();
+  themeBtn.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    syncThemeUI();
+    try { localStorage.setItem('bk-theme', next); } catch (e) {}
+  });
+
+  // Menu Mobile
+  const menuBtn = document.getElementById('menuBtn');
+  const nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.querySelector('use').setAttribute('href', open ? '#i-close' : '#i-menu');
+  });
+
+  // Toggle Mode Anonim
+  const anonCheck = document.getElementById('anonCheck');
+  const identityFields = document.getElementById('identityFields');
+  anonCheck.addEventListener('change', () => {
+    identityFields.hidden = anonCheck.checked;
+  });
+
+  // Sembunyikan kolom kontak jika memilih "Hanya Ingin Bercerita (Tanpa Balasan)"
+  const responSelect = document.getElementById('responSelect');
+  const kontakField = document.getElementById('kontakField');
+  function syncKontakField() {
+    kontakField.hidden = responSelect.value === 'Cukup Bercerita (Tanpa Balasan)';
+  }
+  responSelect.addEventListener('change', syncKontakField);
+  syncKontakField();
+
+  // Penghitung karakter cerita secara real-time
+  const pesanInput = document.getElementById('pesanInput');
+  const charCount = document.getElementById('charCount');
+  const MAX_CHARS = 2000;
+  function syncCharCount() {
+    const len = pesanInput.value.trim().length;
+    charCount.textContent = len >= 10
+      ? `${len} / ${MAX_CHARS} karakter · siap dikirim`
+      : `${len} / ${MAX_CHARS} karakter (min. 10)`;
+    charCount.classList.toggle('is-ok', len >= 10);
+  }
+  pesanInput.addEventListener('input', syncCharCount);
+  syncCharCount();
+
+  // Validasi & Pengiriman Formulir ke Google Sheets (via Google Apps Script) + Hardening
+  // Tempelkan Web App URL (/exec) dari Google Apps Script Anda di sini (lihat google-apps-script.gs)
+  const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzZ_K3zsuoj5340bCbglcqaXcYArhtDCJ_rZvV_3kcRrcYWOSS8vVwPiqngoxLGXnNxSQ/exec';
+
+  const tanyaForm = document.getElementById('tanyaForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const submitBtnLabel = document.getElementById('submitBtnLabel');
+  const successBox = document.getElementById('successBox');
+  const formError = document.getElementById('formError');
+  const ticketCodeEl = document.getElementById('ticketCode');
+  const ticketMetaEl = document.getElementById('ticketMeta');
+  const copyTicketBtn = document.getElementById('copyTicketBtn');
+  const websiteHp = document.getElementById('websiteHp');
+  const TICKET_KEY = 'bk-last-ticket';
+  const TICKET_META_KEY = 'bk-last-ticket-meta';
+  const COOLDOWN_KEY = 'bk-last-submit-ts';
+  const TICKET_PATTERN = /^BK-\d{4}-\d{3}$/;
+  const COOLDOWN_MS = 15000;
+  let isSubmitting = false;
+
+  function setSubmittingState(loading) {
+    isSubmitting = loading;
+    if (submitBtn) submitBtn.disabled = loading;
+    if (submitBtnLabel) submitBtnLabel.textContent = loading ? 'Mengirim pesan...' : 'Kirim ke Ruang BK';
+  }
+
+  function generateSecureTicketCode() {
+    let num;
+    if (window.crypto && window.crypto.getRandomValues) {
+      const arr = new Uint32Array(1);
+      window.crypto.getRandomValues(arr);
+      num = 100 + (arr[0] % 900);
+    } else {
+      num = Math.floor(100 + Math.random() * 900);
+    }
+    return `BK-${new Date().getFullYear()}-${num}`;
+  }
+
+  try {
+    const savedTicket = localStorage.getItem(TICKET_KEY);
+    if (savedTicket && TICKET_PATTERN.test(savedTicket)) {
+      ticketCodeEl.textContent = savedTicket;
+      const savedMeta = localStorage.getItem(TICKET_META_KEY);
+      if (savedMeta && savedMeta.length <= 160 && ticketMetaEl) {
+        ticketMetaEl.textContent = savedMeta;
+      }
+      tanyaForm.hidden = true;
+      successBox.hidden = false;
+    } else if (savedTicket) {
+      localStorage.removeItem(TICKET_KEY);
+      localStorage.removeItem(TICKET_META_KEY);
+    }
+  } catch (e) {}
+
+  tanyaForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (isSubmitting) return;
+
+    // Proteksi honeypot anti-bot
+    if (websiteHp && websiteHp.value.trim() !== '') {
+      return;
+    }
+
+    // Proteksi cooldown anti-spam (15 detik)
+    try {
+      const lastTs = Number(localStorage.getItem(COOLDOWN_KEY) || 0);
+      const elapsed = Date.now() - lastTs;
+      if (lastTs > 0 && elapsed < COOLDOWN_MS) {
+        const waitSec = Math.ceil((COOLDOWN_MS - elapsed) / 1000);
+        formError.textContent = `Mohon tunggu ${waitSec} detik sebelum mengirim pesan berikutnya.`;
+        return;
+      }
+    } catch (e) {}
+
+    const bidang = document.getElementById('bidangSelect').value.trim();
+    const pesan = pesanInput.value.trim();
+
+    if (!bidang) {
+      formError.textContent = 'Silakan pilih bidang topik terlebih dahulu.';
+      document.getElementById('bidangSelect').focus();
+      return;
+    }
+    if (pesan.length < 10) {
+      formError.textContent = 'Tuliskan cerita atau pertanyaanmu minimal 10 karakter agar mudah dipahami.';
+      pesanInput.focus();
+      return;
+    }
+    if (pesan.length > MAX_CHARS) {
+      formError.textContent = `Panjang pesan maksimal ${MAX_CHARS} karakter.`;
+      pesanInput.focus();
+      return;
+    }
+
+    if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes('PASTE_URL_WEB_APP')) {
+      formError.textContent = 'Endpoint Google Sheets belum dikonfigurasi oleh admin (lihat web-tanya-BK/google-apps-script.gs).';
+      return;
+    }
+
+    formError.textContent = '';
+    const isAnon = anonCheck.checked;
+    const nama = isAnon ? 'Anonim' : document.getElementById('namaInput').value.trim();
+    const kelas = isAnon ? '-' : document.getElementById('kelasInput').value.trim();
+    const respon = responSelect.value.trim();
+    const kontak = respon === 'Cukup Bercerita (Tanpa Balasan)'
+      ? '-'
+      : document.getElementById('kontakInput').value.trim();
+    const code = generateSecureTicketCode();
+
+    const payload = new URLSearchParams({
+      ticket: code,
+      anonim: isAnon ? 'ya' : 'tidak',
+      nama: nama || '-',
+      kelas: kelas || '-',
+      bidang,
+      respon,
+      kontak: kontak || '-',
+      pesan,
+      website: websiteHp ? websiteHp.value : ''
+    });
+
+    setSubmittingState(true);
+    try {
+      const response = await fetch(APPS_SCRIPT_URL, {
+        method: 'POST',
+        body: payload
+      });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+      const result = await response.json();
+      if (!result || result.ok !== true) {
+        throw new Error((result && result.error) || 'Gagal menyimpan pertanyaan.');
+      }
+
+      const finalCode = (result.ticket && TICKET_PATTERN.test(result.ticket)) ? result.ticket : code;
+      const waktu = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+      const metaText = `Bidang ${bidang} · Terkirim ke Tim BK pada ${waktu}.`;
+      ticketCodeEl.textContent = finalCode;
+      if (ticketMetaEl) ticketMetaEl.textContent = metaText;
+      try {
+        localStorage.setItem(TICKET_KEY, finalCode);
+        localStorage.setItem(TICKET_META_KEY, metaText);
+        localStorage.setItem(COOLDOWN_KEY, String(Date.now()));
+      } catch (err) {}
+
+      tanyaForm.hidden = true;
+      successBox.hidden = false;
+    } catch (err) {
+      formError.textContent = 'Gagal mengirim pesan. Periksa koneksi internetmu lalu coba lagi.';
+    } finally {
+      setSubmittingState(false);
+    }
+  });
+
+  if (copyTicketBtn) {
+    copyTicketBtn.addEventListener('click', async () => {
+      const code = ticketCodeEl.textContent;
+      let ok = false;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try { await navigator.clipboard.writeText(code); ok = true; } catch (e) {}
+      }
+      copyTicketBtn.textContent = ok ? 'Tersalin!' : 'Salin Manual';
+      window.setTimeout(() => { copyTicketBtn.textContent = 'Salin Kode'; }, 2000);
+    });
+  }
+
+  document.getElementById('resetFormBtn').addEventListener('click', () => {
+    try {
+      localStorage.removeItem(TICKET_KEY);
+      localStorage.removeItem(TICKET_META_KEY);
+    } catch (e) {}
+    tanyaForm.reset();
+    identityFields.hidden = false;
+    syncKontakField();
+    syncCharCount();
+    successBox.hidden = true;
+    tanyaForm.hidden = false;
+  });
+</script>
+<script src="../scroll-animasi.js"></script>
+
+  <script src="../search.js"></script>
+  <script src="../menu-animasi.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+/* Animasi scroll halus: halaman Materi Edukasi, Tanya BK, dan Tentang Kami */
+html {
+  scroll-behavior: smooth;
+}
+
+.scroll-reveal {
+  opacity: 0;
+}
+
+.scroll-reveal.is-in {
+  opacity: 1;
+  animation: scrollReveal .7s cubic-bezier(.22, 1, .36, 1) var(--reveal-delay, 0ms) backwards;
+}
+
+@keyframes scrollReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0) scale(.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Gerakan tipis pada hero mengikuti guliran halaman */
+.scroll-parallax {
+  transform: translate3d(0, var(--scroll-shift, 0px), 0);
+  transition: transform .18s linear;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .scroll-reveal,
+  .scroll-parallax {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+}

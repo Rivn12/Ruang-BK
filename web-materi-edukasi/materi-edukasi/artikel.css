@@ -1,0 +1,239 @@
+/* ===== Layout Halaman Bacaan Artikel Edukasi ===== */
+.reader {
+  padding: 32px 20px 64px;
+}
+
+.news {
+  max-width: 740px;
+  margin: 0 auto;
+  animation: fadeArticle .5s ease both;
+}
+
+@keyframes fadeArticle {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.news__crumb {
+  font-size: .86rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+.news__crumb a {
+  color: var(--teal-dark);
+}
+.news__crumb a:hover {
+  text-decoration: underline;
+}
+
+.news__tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #d4f1ea;
+  color: #0b6b5c;
+  font-size: .8rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.news__title {
+  margin: 0 0 14px;
+  font-size: clamp(1.7rem, 4.2vw, 2.45rem);
+  font-weight: 800;
+  line-height: 1.24;
+  color: var(--ink);
+  letter-spacing: -.015em;
+}
+
+.news__lead {
+  margin: 0 0 18px;
+  font-size: clamp(1rem, 2vw, 1.14rem);
+  line-height: 1.68;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.news__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.meta-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.meta-date svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* Sampul Artikel (Mewarisi class ilustrasi dari style.css) */
+.news__cover {
+  margin: 24px 0 30px;
+  height: clamp(190px, 34vw, 270px);
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+/* Isi Bacaan */
+.news__body {
+  font-size: 1.03rem;
+  line-height: 1.85;
+  color: var(--ink);
+}
+.news__body p {
+  margin: 0 0 18px;
+}
+.news__body h2 {
+  margin: 32px 0 12px;
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: var(--teal-dark);
+  line-height: 1.35;
+}
+
+.news__quote {
+  margin: 28px 0;
+  padding: 18px 22px;
+  border-left: 4px solid var(--teal);
+  background: var(--mint-bg);
+  border-radius: 0 14px 14px 0;
+  font-size: 1.04rem;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--teal-dark);
+}
+
+/* Kotak Langkah Praktis */
+.news__tips {
+  margin: 30px 0 10px;
+  padding: 22px 24px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.news__tips h3 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--teal-dark);
+}
+.news__tips ul {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 10px;
+}
+.news__tips li {
+  font-size: .96rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* Tombol Kembali */
+.news__foot {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--teal-dark);
+  color: #fff;
+  font-size: .92rem;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(11, 85, 96, .2);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.btn-back:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(11, 85, 96, .28);
+}
+.btn-back svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Mode Gelap */
+:root[data-theme="dark"] .news__tag {
+  background: rgba(63, 208, 182, .16);
+  color: #64e7cf;
+}
+:root[data-theme="dark"] .btn-back {
+  background: var(--teal);
+  color: #08262c;
+}
+
+/* Responsif Mobile */
+@media (max-width: 560px) {
+  .reader {
+    padding: 20px 16px 48px;
+  }
+
+  .news__body {
+    font-size: .98rem;
+    line-height: 1.78;
+  }
+
+  .news__quote {
+    padding: 14px 16px;
+    font-size: .98rem;
+  }
+
+  .news__tips {
+    padding: 18px;
+  }
+}
+
+/* Tampilan Cetak / Simpan PDF */
+@media print {
+  .header,
+  .footer,
+  .news__foot,
+  .related-articles,
+  .reading-progress,
+  .back-to-top,
+  .skip-link {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .reader {
+    padding: 0;
+  }
+
+  .news {
+    max-width: 100%;
+    animation: none;
+  }
+
+  .news__quote,
+  .news__tips {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}

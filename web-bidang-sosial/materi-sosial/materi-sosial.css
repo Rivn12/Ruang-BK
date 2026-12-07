@@ -1,0 +1,171 @@
+/* ===== Layout Halaman Bacaan Ala Berita ===== */
+.reader {
+  padding: 28px 20px 64px;
+}
+
+.news {
+  max-width: 740px;
+  margin: 0 auto;
+  animation: fadeArticle .55s ease both;
+}
+
+@keyframes fadeArticle {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Breadcrumb */
+.news__crumb {
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--muted, #5c747a);
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+.news__crumb a {
+  color: var(--teal-dark);
+  text-decoration: none;
+}
+.news__crumb a:hover {
+  text-decoration: underline;
+}
+
+/* Kepala Artikel */
+.news__tag {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #fbe8cf;
+  color: #8a4b14;
+  font-size: .8rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.news__title {
+  margin: 0 0 14px;
+  font-size: clamp(1.65rem, 4vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.news__lead {
+  margin: 0 0 16px;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.65;
+  color: var(--muted, #4a6369);
+  font-weight: 500;
+}
+
+.news__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--muted, #5c747a);
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Ilustrasi Utama */
+.news__cover {
+  margin: 24px 0 28px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.news__cover svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Isi Berita */
+.news__body {
+  font-size: 1.03rem;
+  line-height: 1.85;
+  color: var(--ink);
+}
+
+.news__body p {
+  margin: 0 0 18px;
+}
+
+.news__body h2 {
+  margin: 32px 0 12px;
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: var(--teal-dark);
+  line-height: 1.35;
+}
+
+/* Kutipan Sorotan */
+.news__quote {
+  margin: 28px 0;
+  padding: 18px 22px;
+  border-left: 4px solid #e69d45;
+  background: #fdf4e7;
+  border-radius: 0 14px 14px 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.65;
+  color: #6e3b10;
+}
+
+/* Footer & Tombol Kembali */
+.news__foot {
+  margin-top: 36px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--teal-dark);
+  color: #fff;
+  font-size: .92rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(11, 85, 96, .2);
+  transition: transform .2s ease;
+}
+.btn-back:hover {
+  transform: translateY(-2px);
+}
+.btn-back svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Mode Gelap */
+:root[data-theme="dark"] .news__tag {
+  background: var(--mint-bg);
+  color: #f6b64a;
+}
+:root[data-theme="dark"] .news__crumb a,
+:root[data-theme="dark"] .news__body h2 {
+  color: var(--teal);
+}
+:root[data-theme="dark"] .news__quote {
+  background: var(--surface);
+  color: #f6b64a;
+}
+:root[data-theme="dark"] .news__cover rect:first-child {
+  fill: #24211c;
+}
+:root[data-theme="dark"] .news__cover circle:first-of-type {
+  fill: #332c22;
+}
+:root[data-theme="dark"] .btn-back {
+  background: var(--teal);
+  color: #08262c;
+}

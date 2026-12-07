@@ -1,0 +1,319 @@
+/* ===== Hero Tentang Kami ===== */
+.hero--about {
+  padding: 36px 20px 42px;
+  text-align: center;
+}
+
+.about-hero__inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-size: .86rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.breadcrumb a { color: var(--teal-dark); }
+.breadcrumb a:hover { text-decoration: underline; }
+
+.about-title {
+  margin: 0 0 14px;
+  font-size: clamp(2.1rem, 7.5vw, 3.4rem);
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -.02em;
+  line-height: 1.12;
+}
+.about-title span { color: var(--teal); }
+
+.about-desc {
+  margin: 0 auto;
+  max-width: 54ch;
+  font-size: clamp(.94rem, 3.6vw, 1.05rem);
+  font-weight: 500;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ===== Banner Identitas Kampus ===== */
+.about-intro {
+  padding-top: 28px;
+  padding-bottom: 10px;
+}
+
+.campus-banner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: clamp(22px, 3.5vw, 32px);
+  border-radius: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.campus-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  background: var(--mint-bg);
+  color: var(--teal);
+}
+.campus-icon svg {
+  width: 38px;
+  height: 38px;
+}
+
+.campus-badge {
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: var(--mint-bg);
+  color: var(--teal-dark);
+  font-size: .8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.campus-text h2 {
+  margin: 0 0 8px;
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.campus-text p {
+  margin: 0;
+  font-size: .96rem;
+  line-height: 1.68;
+  color: var(--muted);
+}
+
+/* ===== Header Section ===== */
+.section-head {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 28px;
+}
+.section-head h2 {
+  margin: 0 0 8px;
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+  font-weight: 800;
+  color: var(--ink);
+}
+.section-head p {
+  margin: 0;
+  font-size: .95rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* ===== Grid Tim Penyusun ===== */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.member-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 28px 22px;
+  border-radius: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  transition: transform .25s ease, border-color .25s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--teal);
+}
+
+.member-avatar {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: .02em;
+  margin-bottom: 16px;
+}
+
+.av--1 {
+  background: #d4f1ea;
+  color: #0b6b5c;
+}
+.av--2 {
+  background: #fde7c7;
+  color: #a85c06;
+}
+.av--3 {
+  background: #d9e8fb;
+  color: #1f52a0;
+}
+
+:root[data-theme="dark"] .av--1 { background: rgba(63, 208, 182, .2); color: #64e7cf; }
+:root[data-theme="dark"] .av--2 { background: rgba(246, 182, 74, .22); color: #f7bf63; }
+:root[data-theme="dark"] .av--3 { background: rgba(96, 165, 250, .22); color: #84bdff; }
+
+.member-role {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--mint-bg);
+  color: var(--teal-dark);
+  font-size: .78rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.member-name {
+  margin: 0 0 8px;
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.member-meta {
+  margin: 0 0 14px;
+  padding-bottom: 14px;
+  width: 100%;
+  border-bottom: 1px solid var(--line);
+  font-size: .83rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--teal-dark);
+}
+
+.member-bio {
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* ===== Nilai & CTA ===== */
+.values-section {
+  padding-top: 12px;
+  padding-bottom: 52px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.value-card {
+  padding: 22px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.value-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--mint-bg);
+  color: var(--teal);
+  margin-bottom: 12px;
+}
+.value-icon svg { width: 22px; height: 22px; }
+
+.value-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.value-card p {
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.62;
+  color: var(--muted);
+}
+
+.about-cta {
+  text-align: center;
+  padding: 28px 20px;
+  border-radius: 22px;
+  background: var(--mint-bg);
+  border: 1px solid var(--line);
+}
+
+.about-cta p {
+  margin: 0 0 16px;
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.about-cta__btns {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  border: 1.5px solid var(--teal-dark);
+  background: transparent;
+  font-size: .94rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+  transition: background .2s, color .2s;
+}
+.btn-ghost:hover {
+  background: var(--teal-dark);
+  color: #fff;
+}
+
+/* Responsif */
+@media (max-width: 1080px) {
+  .hero--about { border-radius: 0 0 40px 40px; }
+}
+
+@media (max-width: 900px) {
+  .team-grid,
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .campus-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+}

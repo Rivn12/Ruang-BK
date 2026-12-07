@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta name="description" content="Ruang BK: ruang digital Bimbingan dan Konseling untuk mengenal diri, memahami lingkungan, dan mengembangkan potensi.">
+  <meta name="theme-color" content="#14a38b">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%2314a38b'/><circle cx='50' cy='36' r='12' fill='%23f6b64a'/></svg>">
+  <title>Ruang BK – Bimbingan dan Konseling</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Ruang BK">
+  <meta property="og:title" content="Ruang BK – Bimbingan dan Konseling">
+  <meta property="og:description" content="Ruang BK: ruang digital Bimbingan dan Konseling untuk mengenal diri, memahami lingkungan, dan mengembangkan potensi.">
+  <meta name="twitter:card" content="summary">
+  <script>
+    try {
+      const t = localStorage.getItem('bk-theme');
+      if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+    } catch (e) { }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="menu-animasi.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- Ikon (sprite) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-news" viewBox="0 0 24 24">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-face" viewBox="0 0 24 24">
+        <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.7A8.4 8.4 0 1 1 21 11.5z" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-users" viewBox="0 0 24 24">
+        <path
+          d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4.5" fill="currentColor" />
+        <path
+          d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77"
+          fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3" fill="none" stroke="currentColor"
+          stroke-width="2.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24">
+        <path d="M9 18l6-6-6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24">
+        <path d="M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM16 2v4M8 2v4M3 10h18"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-case" viewBox="0 0 24 24">
+        <path
+          d="M4 7h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zM16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="7.5" r="4.5" fill="currentColor" />
+        <path d="M3 21c0-4.4 4-7 9-7s9 2.6 9 7z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-mega" viewBox="0 0 24 24">
+        <path d="M3 10v4a1 1 0 0 0 1 1h3l8 4V5L7 9H4a1 1 0 0 0-1 1z" fill="currentColor" />
+        <path d="M19 8a5 5 0 0 1 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linejoin="round" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="brand" aria-label="Ruang BK Beranda">
+        <svg class="brand__logo" viewBox="0 0 64 56" aria-hidden="true">
+          <circle cx="32" cy="12" r="9" fill="#f6b64a" />
+          <path d="M32 54V22C25 15 12 14 3 17v33c9-3 22-2 29 4zM32 54V22c7-7 20-8 29-5v33c-9-3-22-2-29 4z"
+            fill="#14a38b" />
+          <path d="M32 50V26c-6-5-16-6-24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round" />
+          <path d="M32 50V26c6-5 16-6 24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round" />
+        </svg>
+        <span class="brand__name">Ruang BK</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu utama">
+        <a href="index.html" class="nav__link is-active" aria-current="page"><svg aria-hidden="true">
+            <use href="#i-home" />
+          </svg>Beranda</a>
+        <a href="Tentang-bk.html" class="nav__link"><svg aria-hidden="true">
+            <use href="#i-book" />
+          </svg>Tentang BK</a>
+        <a href="layanan.html" class="nav__link"><svg aria-hidden="true">
+            <use href="#i-layers" />
+          </svg>Layanan BK</a>
+        <a href="web-materi-edukasi/materi-edukasi.html" class="nav__link"><svg aria-hidden="true">
+            <use href="#i-news" />
+          </svg>Materi Edukasi</a>
+        <a href="web-kenali-dirimu/kenali-dirimu.html" class="nav__link"><svg aria-hidden="true">
+            <use href="#i-face" />
+          </svg>Kenali Dirimu</a>
+        <a href="web-tanya-BK/tanya-BK.html" class="nav__link"><svg aria-hidden="true">
+            <use href="#i-chat" />
+          </svg>Tanya BK</a>
+        <a href="web-tentang-kami/tentang-kami.html" class="nav__link"><svg aria-hidden="true">
+            <use href="#i-users" />
+          </svg>Tentang Kami</a>
+      </nav>
+
+      <div class="header__tools">
+        <button class="icon-btn icon-btn--pill" id="themeBtn" type="button" aria-label="Ganti ke mode gelap"
+          aria-pressed="false">
+          <svg aria-hidden="true">
+            <use href="#i-moon" />
+          </svg>
+        </button>
+        <span class="divider" aria-hidden="true"></span>
+        <button class="icon-btn" id="searchBtn" type="button" aria-label="Cari materi" aria-expanded="false"
+          aria-controls="searchPanel">
+          <svg aria-hidden="true">
+            <use href="#i-search" />
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false"
+          aria-controls="nav">
+          <svg aria-hidden="true">
+            <use href="#i-menu" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Panel Pencarian -->
+    <div class="search-panel" id="searchPanel" hidden>
+      <div class="search-panel__inner">
+        <div class="search-box">
+          <svg aria-hidden="true">
+            <use href="#i-search" />
+          </svg>
+          <input type="search" id="searchInput" placeholder="Cari bidang layanan atau artikel edukasi..."
+            autocomplete="off" aria-label="Cari bidang layanan atau artikel edukasi">
+          <button type="button" class="search-close" id="searchClose" aria-label="Tutup pencarian">
+            <svg aria-hidden="true">
+              <use href="#i-close" />
+            </svg>
+          </button>
+        </div>
+        <div class="search-results" id="searchResults" aria-live="polite"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__inner">
+        <div class="hero__text">
+          <h1>
+            <span class="hero__small">Selamat Datang di</span>
+            <span class="hero__big">Ruang BK</span>
+          </h1>
+          <p>Sebuah ruang digital untuk mengenal diri, memahami lingkungan, mengembangkan potensi, dan menemukan wawasan
+            baru melalui Bimbingan dan Konseling.</p>
+          <div class="hero__actions">
+            <a href="#bidang" class="btn">Mulai Jelajahi <svg aria-hidden="true">
+                <use href="#i-arrow" />
+              </svg></a>
+            <a href="web-kenali-dirimu/kenali-dirimu.html" class="btn btn--outline">Coba Kenali Dirimu <svg aria-hidden="true">
+                <use href="#i-face" />
+              </svg></a>
+          </div>
+        </div>
+
+        <div class="hero__art">
+          <svg viewBox="0 0 560 404" role="img" aria-label="Ilustrasi konselor dan siswa sedang berbincang">
+            <path class="art-blob"
+              d="M60 230c-20-90 40-170 140-180 90-9 150 30 230 20 70-9 110 40 100 110-10 80-60 140-150 150-100 12-180-10-250-30-40-12-62-35-70-70z"
+              fill="#cdeee6" />
+            <!-- tanaman kiri -->
+            <g fill="#2aa58e">
+              <path d="M40 400c-10-60 10-110 50-140 10 50 0 100-50 140z" />
+              <path d="M95 400c-5-50 20-90 60-110 0 45-15 85-60 110z" fill="#1c8c78" />
+            </g>
+            <!-- tanaman kanan -->
+            <g fill="#2aa58e">
+              <path d="M520 400c10-60-10-110-50-140-10 50 0 100 50 140z" />
+              <path d="M470 400c5-50-20-90-60-110 0 45 15 85 60 110z" fill="#1c8c78" />
+            </g>
+            <!-- sofa -->
+            <rect x="40" y="320" width="150" height="80" rx="30" fill="#8fd3c6" />
+            <rect x="380" y="330" width="170" height="70" rx="30" fill="#8fd3c6" />
+
+            <!-- konselor -->
+            <path d="M130 400c0-70 30-125 85-135l50 0c55 10 85 65 85 135z" fill="#f1d9b0" />
+            <rect x="238" y="256" width="24" height="18" rx="8" fill="#f3c5a2" />
+            <path d="M230 265l30 60 30-60z" fill="#fff" />
+            <path d="M232 262l25 70" stroke="#14465a" stroke-width="3" fill="none" />
+            <rect x="236" y="322" width="22" height="18" rx="3" fill="#cfeef7" stroke="#14465a" stroke-width="2" />
+            <rect x="260" y="330" width="100" height="68" rx="8" fill="#26262c" transform="rotate(-7 310 364)" />
+            <rect x="270" y="338" width="80" height="52" rx="4" fill="#fff" opacity=".92"
+              transform="rotate(-7 310 364)" />
+            <!-- rambut belakang konselor -->
+            <path d="M200 222c-4-42 22-68 50-68s54 26 50 68c-14-12-86-12-100 0z" fill="#2f1e14" />
+            <!-- telinga & kepala konselor -->
+            <circle cx="202" cy="218" r="7" fill="#f3c5a2" />
+            <circle cx="298" cy="218" r="7" fill="#f3c5a2" />
+            <circle cx="250" cy="215" r="48" fill="#fbd9bd" />
+            <!-- rambut depan & poni konselor -->
+            <path d="M201 212c-2-36 22-58 49-58 14 0 24 4 30 10 4-4 8-6 11-4-1 5-3 8-6 10 11 7 17 22 14 42-3-12-9-18-16-20-6 10-16 14-26 10-7 8-19 10-28 4-7 7-17 8-24 2-2 6-3 10-4 14z" fill="#2f1e14" />
+            <!-- alis, mata & senyum konselor -->
+            <path d="M224 203q8-4 16 0" stroke="#2f1e14" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            <path d="M260 203q8-4 16 0" stroke="#2f1e14" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            <circle cx="232" cy="212" r="3.5" fill="#26262c" />
+            <circle cx="268" cy="212" r="3.5" fill="#26262c" />
+            <path d="M228 232q18 16 38 0z" fill="#fff" stroke="#8a3b3b" stroke-width="2" />
+            <path d="M312 290c30-10 50-30 78-34" stroke="#fbd9bd" stroke-width="16" stroke-linecap="round"
+              fill="none" />
+
+            <!-- siswa -->
+            <rect x="444" y="252" width="24" height="24" rx="8" fill="#f3c5a2" />
+            <path d="M400 400c0-80 20-120 70-130 50 10 70 50 70 130z" fill="#1f5c7a" />
+            <!-- rambut belakang siswa -->
+            <path d="M394 222c-4-38 20-64 46-64 28 0 48 24 46 64-14-10-78-10-92 0z" fill="#3b2316" />
+            <!-- telinga & kepala siswa -->
+            <circle cx="482" cy="218" r="7" fill="#f3c5a2" />
+            <circle cx="440" cy="215" r="44" fill="#fbd9bd" />
+            <!-- rambut depan & poni siswa -->
+            <path d="M396 212c-2-34 20-54 45-54 11 0 20 3 26 9 4-4 8-6 11-4-1 5-3 8-6 10 10 7 15 21 12 39-3-11-9-16-15-18-4 9-12 13-20 10-5 8-14 11-22 6-6 8-15 10-22 5-3 5-5 10-9 13z" fill="#3b2316" />
+            <!-- alis, dua mata, hidung & senyum siswa -->
+            <path d="M412 204q7-4 14 0" stroke="#3b2316" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            <path d="M440 204q7-4 14 0" stroke="#3b2316" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            <circle cx="419" cy="214" r="3.5" fill="#26262c" />
+            <circle cx="447" cy="214" r="3.5" fill="#26262c" />
+            <path d="M432 217l-3 7 3 2.5" stroke="#d99b78" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M422 236q11 8 22 0" stroke="#8a3b3b" stroke-width="2.5" fill="none" stroke-linecap="round" />
+
+            <!-- bubble -->
+            <path class="art-bubble"
+              d="M250 40h240a40 40 0 0 1 40 40v8a40 40 0 0 1-40 40H330l-30 30 6-30h-56a40 40 0 0 1-40-40v-8a40 40 0 0 1 40-40z"
+              fill="#fff" />
+            <g transform="translate(300 85)" fill="none" stroke="#2c4b5a" stroke-width="2">
+              <circle r="22" />
+              <circle r="16" transform="rotate(20)" />
+              <circle r="10" transform="rotate(50)" />
+              <circle r="4" />
+            </g>
+            <path d="M345 85h40m-10-8 10 8-10 8" stroke="#2c4b5a" stroke-width="3" fill="none" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <g transform="translate(430 85)">
+              <path d="M0-26c-16 0-26 11-26 24 0 10 6 15 10 21v8h32v-8c4-6 10-11 10-21 0-13-10-24-26-24z"
+                transform="scale(.8)" fill="#f9c846" />
+              <rect x="-8" y="18" width="16" height="8" rx="2" fill="#3a4a55" />
+              <path d="M-34-26l-8-6M34-26l8-6M0-40v-9" stroke="#f9b233" stroke-width="3" stroke-linecap="round" />
+            </g>
+            <!-- garis dasar -->
+            <rect class="art-ground" x="28" y="396" width="524" height="6" rx="3" fill="#9fd9cd" />
+          </svg>
+          <p class="hero__quote hero__quote--home" id="heroQuote">Kenali Diri,<br>Pahami Sesama,<br>Temukan Solusi.</p>
+        </div>
+      </div>
+      <div class="hero__dots" role="tablist" aria-label="Kutipan inspirasi BK">
+        <button type="button" class="on" role="tab" aria-selected="true" aria-label="Kutipan 1"
+          data-quote="Kenali Diri,|Pahami Sesama,|Temukan Solusi."></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Kutipan 2"
+          data-quote="Berani Bercerita,|Siap Bertumbuh,|Raih Potensi."></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Kutipan 3"
+          data-quote="Langkah Kecil,|Perubahan Nyata,|Masa Depan Cerah."></button>
+      </div>
+    </section>
+
+    <!-- ============ PILAR KEUNGGULAN ============ -->
+    <section class="highlights" aria-label="Keunggulan Ruang BK">
+      <div class="highlights__grid">
+        <div class="highlight-item">
+          <span class="highlight-item__icon" aria-hidden="true"><svg><use href="#i-layers" /></svg></span>
+          <div>
+            <strong>4 Bidang Layanan</strong>
+            <small>Pribadi, Sosial, Belajar &amp; Karier</small>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-item__icon" aria-hidden="true"><svg><use href="#i-news" /></svg></span>
+          <div>
+            <strong>11+ Materi Edukasi</strong>
+            <small>Ringkas, praktis &amp; berbasis BK</small>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-item__icon" aria-hidden="true"><svg><use href="#i-face" /></svg></span>
+          <div>
+            <strong>Tes Refleksi Diri</strong>
+            <small>Kenali kekuatan &amp; potensi dirimu</small>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-item__icon" aria-hidden="true"><svg><use href="#i-shield" /></svg></span>
+          <div>
+            <strong>Gratis &amp; Rahasia</strong>
+            <small>Sesuai asas kerahasiaan kode etik BK</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EMPAT BIDANG ============ -->
+    <section class="section bidang" id="bidang">
+      <h2 class="section__title"><span>Empat Bidang Layanan BK</span></h2>
+      <div class="cards">
+        <a href="web-Bidang-pribadi/bidang-pribadi.html" class="card card--teal">
+          <span class="card__icon" aria-hidden="true"><svg aria-hidden="true">
+              <use href="#i-user" />
+            </svg></span>
+          <span class="card__body"><strong>Bidang Pribadi</strong><small>Mengenal diri dan mengelola
+              emosi.</small></span>
+          <span class="card__go" aria-hidden="true"><svg aria-hidden="true">
+              <use href="#i-chev" />
+            </svg></span>
+        </a>
+        <a href="web-bidang-sosial/bidang-sosial.html" class="card card--orange">
+          <span class="card__icon" aria-hidden="true"><svg aria-hidden="true">
+              <use href="#i-users" />
+            </svg></span>
+          <span class="card__body"><strong>Bidang Sosial</strong><small>Membangun hubungan yang sehat.</small></span>
+          <span class="card__go" aria-hidden="true"><svg aria-hidden="true">
+              <use href="#i-chev" />
+            </svg></span>
+        </a>
+        <a href="web-bidang-belajar/bidang-belajar.html" class="card card--blue">
+          <span class="card__icon" aria-hidden="true"><svg aria-hidden="true">
+              <use href="#i-book" />
+            </svg></span>
+          <span class="card__body"><strong>Bidang Belajar</strong><small>Meraih prestasi dengan strategi
+              tepat.</small></span>
+          <span class="card__go" aria-hidden="true"><svg aria-hidden="true">
+              <use href="#i-chev" />
+            </svg></span>
+        </a>
+        <a href="web-bidang-karier/bidang-karier.html" class="card card--mint">
+          <span class="card__icon" aria-hidden="true"><svg aria-hidden="true">
+              <use href="#i-case" />
+            </svg></span>
+          <span class="card__body"><strong>Bidang Karier</strong><small>Menentukan arah masa depan.</small></span>
+          <span class="card__go" aria-hidden="true"><svg aria-hidden="true">
+              <use href="#i-chev" />
+            </svg></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ ARTIKEL ============ -->
+    <section class="section" id="artikel">
+      <div class="section__head">
+        <h2 class="section__heading"><svg aria-hidden="true">
+            <use href="#i-mega" />
+          </svg>Materi BK</h2>
+        <div class="articles__controls">
+          <div class="articles__tabs" id="articleTabs" role="tablist" aria-label="Kategori artikel edukasi">
+            <button type="button" class="articles__tab is-active" role="tab" aria-selected="true"
+              data-category="Pribadi">Pribadi</button>
+            <button type="button" class="articles__tab" role="tab" aria-selected="false"
+              data-category="Sosial">Sosial</button>
+            <button type="button" class="articles__tab" role="tab" aria-selected="false"
+              data-category="Belajar">Belajar</button>
+            <button type="button" class="articles__tab" role="tab" aria-selected="false"
+              data-category="Karier">Karier</button>
+          </div>
+          <a href="web-materi-edukasi/materi-edukasi.html" class="link-all">Lihat semua materi <svg aria-hidden="true">
+              <use href="#i-arrow" />
+            </svg></a>
+        </div>
+      </div>
+
+      <div class="articles" id="articlesGrid" aria-live="polite">
+        <a href="web-materi-edukasi/materi-edukasi/mengenal-diri.html" class="article">
+          <span class="article__img img-sunrise" role="img"
+            aria-label="Ilustrasi orang merentangkan tangan saat matahari terbit"></span>
+          <span class="article__body">
+            <strong>Mengapa Mengenal Diri Sendiri Itu Penting?</strong>
+            <span class="article__meta"><span class="date"><svg aria-hidden="true">
+                  <use href="#i-cal" />
+                </svg><span>12 Mei 2025</span></span><em class="tag tag--teal">Pribadi</em></span>
+          </span>
+        </a>
+        <a href="web-materi-edukasi/materi-edukasi/percaya-diri.html" class="article">
+          <span class="article__img img-books" role="img" aria-label="Ilustrasi tumpukan buku di perpustakaan"></span>
+          <span class="article__body">
+            <strong>Cara Membangun Kepercayaan Diri</strong>
+            <span class="article__meta"><span class="date"><svg aria-hidden="true">
+                  <use href="#i-cal" />
+                </svg><span>8 Mei 2025</span></span><em class="tag tag--teal">Pribadi</em></span>
+          </span>
+        </a>
+        <a href="web-materi-edukasi/materi-edukasi/mengelola-emosi.html" class="article">
+          <span class="article__img img-calm" role="img" aria-label="Ilustrasi gelombang tenang dan matahari senja"></span>
+          <span class="article__body">
+            <strong>Mengelola Emosi Sehat di Usia Remaja</strong>
+            <span class="article__meta"><span class="date"><svg aria-hidden="true">
+                  <use href="#i-cal" />
+                </svg><span>3 Mei 2025</span></span><em class="tag tag--teal">Pribadi</em></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ FITUR INTERAKTIF UNGGULAN ============ -->
+    <section class="section" aria-label="Fitur interaktif Ruang BK">
+      <div class="cta-band">
+        <div class="cta-card cta-card--quiz">
+          <div>
+            <span class="cta-card__badge"><svg aria-hidden="true"><use href="#i-face" /></svg>Refleksi Interaktif</span>
+            <h3>Belum Yakin Fokus Pengembangan Dirimu?</h3>
+            <p>Ikuti kuis singkat 8 pertanyaan di <strong>Kenali Dirimu</strong> untuk melihat peta kekuatan utama dan rekomendasi materi BK yang paling cocok untukmu.</p>
+          </div>
+          <div class="cta-card__foot">
+            <a href="web-kenali-dirimu/kenali-dirimu.html" class="btn">Mulai Tes Refleksi <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </div>
+        </div>
+
+        <div class="cta-card cta-card--ask">
+          <div>
+            <span class="cta-card__badge"><svg aria-hidden="true"><use href="#i-shield" /></svg>Aman &amp; Anonim</span>
+            <h3>Ingin Bercerita atau Konsultasi?</h3>
+            <p>Sampaikan pertanyaan seputar belajar, pertemanan, emosi, atau pilihan jurusan secara anonim melalui layanan <strong>Tanya BK</strong>.</p>
+          </div>
+          <div class="cta-card__foot">
+            <a href="web-tanya-BK/tanya-BK.html" class="btn">Kunjungi Tanya BK <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER QUOTE ============ -->
+  <footer class="footer">
+    <div class="footer__quote-bar">
+      <p class="footer__quote"><span aria-hidden="true">“</span><em>BK hadir untuk mendampingi, bukan menghakimi.”</em></p>
+    </div>
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand" aria-label="Ruang BK Beranda">
+          <svg class="brand__logo" viewBox="0 0 64 56" aria-hidden="true">
+            <circle cx="32" cy="12" r="9" fill="#f6b64a" />
+            <path d="M32 54V22C25 15 12 14 3 17v33c9-3 22-2 29 4zM32 54V22c7-7 20-8 29-5v33c-9-3-22-2-29 4z" fill="#14a38b" />
+            <path d="M32 50V26c-6-5-16-6-24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round" />
+            <path d="M32 50V26c6-5 16-6 24-4" fill="none" stroke="#e9fbf6" stroke-width="3" stroke-linecap="round" />
+          </svg>
+          <span class="brand__name">Ruang BK</span>
+        </a>
+        <p class="footer__brand-desc">Ruang digital Bimbingan dan Konseling untuk mengenal diri, memahami sesama, belajar efektif, dan merencanakan masa depan.</p>
+        <span class="footer__campus">Prodi BK · UNINDRA Jakarta</span>
+      </div>
+
+      <div class="footer__col">
+        <h3>Navigasi</h3>
+        <ul class="footer__links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="Tentang-bk.html">Tentang BK</a></li>
+          <li><a href="layanan.html">Layanan BK</a></li>
+          <li><a href="web-materi-edukasi/materi-edukasi.html">Materi Edukasi</a></li>
+          <li><a href="web-tentang-kami/tentang-kami.html">Tentang Kami</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Empat Bidang</h3>
+        <ul class="footer__links">
+          <li><a href="web-Bidang-pribadi/bidang-pribadi.html">Bidang Pribadi</a></li>
+          <li><a href="web-bidang-sosial/bidang-sosial.html">Bidang Sosial</a></li>
+          <li><a href="web-bidang-belajar/bidang-belajar.html">Bidang Belajar</a></li>
+          <li><a href="web-bidang-karier/bidang-karier.html">Bidang Karier</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Fitur Interaktif</h3>
+        <ul class="footer__links">
+          <li><a href="web-kenali-dirimu/kenali-dirimu.html">Tes Kenali Dirimu</a></li>
+          <li><a href="web-tanya-BK/tanya-BK.html">Konsultasi Tanya BK</a></li>
+          <li><a href="web-materi-edukasi/materi-edukasi.html">Cari Artikel Edukasi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__bottom-inner">
+        <p>&copy; 2026 Ruang BK · Program Studi Bimbingan dan Konseling · Universitas Indraprasta PGRI Jakarta</p>
+        <p>Layanan Informasi &amp; Edukasi Bimbingan Konseling</p>
+      </div>
+    </div>
+  </footer>
+
+    <script src="animasi.js"></script>
+  <script src="search.js"></script>
+  <script src="menu-animasi.js"></script>
+</body>
+
+</html>
